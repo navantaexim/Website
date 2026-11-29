@@ -30,15 +30,15 @@ export default function AIDAFunnel() {
       title: 'Global Visibility',
       action: 'Targeted B2B Marketing & Global Outreach',
       description:
-        'Build international brand visibility and reach relevant buyers, distributors and industry partners through targeted B2B marketing.',
+        'Reach qualified buyers worldwide with targeted AI-powered advertising.',
     },
     {
       stage: 'Interest',
       word: 'INTEREST',
       title: 'Educate Buyers',
-      action: 'Product Showcases & Technical Documentation Sharing',
+      action: 'Product Showcases & Technical Documentation',
       description:
-        'Share product details, catalogues and manufacturing documents so buyers can assess your capabilities.',
+        'Share product catalogues, technical specifications and manufacturing details to build buyer confidence.',
     },
     {
       stage: 'Desire',
