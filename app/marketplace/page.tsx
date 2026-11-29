@@ -2,6 +2,8 @@ import CategoryStrip from "@/components/marketplace/category-strip"
 import HeroSlider from "@/components/marketplace/hero-slider"
 import TrendingProducts from "@/components/marketplace/trending-products"
 
+export const dynamic = 'force-dynamic'
+
 export default function MarketplacePage() {
 
     return (
