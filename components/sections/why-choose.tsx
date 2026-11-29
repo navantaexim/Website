@@ -1,42 +1,43 @@
 'use client'
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 
 export default function WhyChoose() {
   const reasons = [
     {
-      title: 'Industry-Specific Focus',
+      title: 'Global Market Understanding',
       description:
-        'Built exclusively for engineering manufacturers and B2B industrial sectors.',
-      image: '/why/industry-specific.svg',
+        'Explore relevant markets and international opportunities',
+      image: '/why/global-market-insight.png',
     },
     {
-      title: 'AI-Driven Solutions',
+      title: 'Targeted Buyer Connections',
       description:
-        'Every feature is powered by intelligent automation and real-time insights.',
-      image: '/why/ai.svg',
+        'Connect with relevant buyers, importers and distributors.',
+      image: '/why/targeted-buyer-connections.png',
     },
     {
-      title: 'Verified Global Network',
-      description: 'Trusted access to verified buyers across 50+ countries.',
-      image: '/why/global.svg',
+      title: 'Strategic B2B Approach',
+      description: 'Reach the right business audience through focused outreach.',
+      image: '/why/strategic-b2b-growth.png',
     },
     {
-      title: 'One-Stop Growth Platform',
+      title: 'Manufacturer-Centric Solutions',
       description:
-        'A complete ecosystem for marketing, sales, compliance, and scaling.',
-      image: '/why/platform.jpeg',
+        'Align our approach with your products and capabilities.',
+      image: '/why/manufacturer-centric.png',
     },
     {
-      title: 'Cost Effective',
+      title: 'Transparent Business Practices',
       description:
-        'High ROI solutions designed to reduce operational and marketing costs.',
-      image: '/why/cost-effective.svg',
+        'Build trust through clarity and honest communication.',
+      image: '/why/transparent-practices.png',
     },
     {
-      title: 'Performance-Driven Results',
+      title: 'Long-Term Partnerships',
       description:
-        'Proven track record of delivering measurable growth and high-quality leads.',
-      image: '/why/performance.jpeg',
+        'Focus on sustainable business relationships and growth.',
+      image: '/why/long-term-partnerships.png',
     },
   ]
 
@@ -66,7 +67,7 @@ export default function WhyChoose() {
           viewport={{ once: true }}
           className="text-lg text-muted-foreground max-w-2xl mx-auto mt-4"
         >
-          Five strong reasons why engineering manufacturers trust our platform
+          Your trusted partner in building global business opportunities
         </motion.p>
       </div>
 
@@ -87,10 +88,14 @@ export default function WhyChoose() {
 
             {/* Content */}
             <div className="relative p-8 rounded-3xl z-10">
-              <div className="mx-auto mb-6 w-24 h-24 overflow-hidden rounded-2xl">
-                <img
+              <div className="mx-auto mb-6 w-24 h-24 relative overflow-hidden rounded-2xl">
+                <Image
                   src={reason.image}
                   alt={reason.title}
+                  width={192}
+                  height={192}
+                  sizes="96px"
+                  quality={80}
                   className="
       w-full h-full object-contain
       transition-all duration-500 ease-out

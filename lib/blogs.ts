@@ -1,9 +1,16 @@
 import fs from 'fs'
 import path from 'path'
 import { parse } from 'node-html-parser'
-const BLOG_DIR = path.join(process.cwd(), 'blogs')
-const PUBLIC_IMG_DIR = path.join(process.cwd(), 'public/blog-images')
-const CONTENT_MEDIA_DIR = path.join(BLOG_DIR, 'media')
+
+function getBlogDir() {
+  return path.join(/*turbopackIgnore: true*/ process.cwd(), 'blogs')
+}
+function getPublicImgDir() {
+  return path.join(/*turbopackIgnore: true*/ process.cwd(), 'public', 'blog-images')
+}
+function getContentMediaDir() {
+  return path.join(getBlogDir(), 'media')
+}
 
 
 
@@ -20,6 +27,7 @@ function extractMainTitlesFromAside(html: string) {
 
 
 export async function getAllBlogs() {
+  const BLOG_DIR = getBlogDir()
   if (!fs.existsSync(BLOG_DIR)) {
     return []
   }
@@ -108,6 +116,9 @@ export async function getAllBlogs() {
 }
 
 export async function getBlogContent(slug: string) {
+  const BLOG_DIR = getBlogDir()
+  const PUBLIC_IMG_DIR = getPublicImgDir()
+  const CONTENT_MEDIA_DIR = getContentMediaDir()
   const htmlPath = path.join(BLOG_DIR, `${slug}.html`)
 
 
